@@ -2,7 +2,7 @@
 
 A one-page website for AuraStudio by Laiba Aftab. It explains the services (lead capture, web development and AI automation), shows packages and sample projects, and lets visitors send an enquiry.
 
-**Live site:** https://ai-lead-capture.netlify.app/
+**Live site:** https://live-website-demo-dc70a4.netlify.app
 
 ## What is on the page
 - Hero with a WhatsApp button
