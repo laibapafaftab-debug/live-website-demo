@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Capture Leads From Your Website | AuraStudio</title>
+<meta name="description" content="Capture leads from your website and follow up fast. AI lead capture and automation for small businesses and agencies. Message me on WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F2A43'/%3E%3Ctext x='32' y='46' font-size='38' font-family='Arial' font-weight='700' text-anchor='middle' fill='%235CC8D1'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://ai-lead-capture.netlify.app/">
+<meta name="theme-color" content="#0F2A43">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AuraStudio">
+<meta property="og:title" content="Capture Leads From Your Website | AuraStudio">
+<meta property="og:description" content="Capture leads from your website and follow up fast. AI lead capture and automation for small businesses and agencies. Message me on WhatsApp.">
+<meta property="og:url" content="https://ai-lead-capture.netlify.app/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Capture Leads From Your Website | AuraStudio">
+<meta name="twitter:description" content="Capture leads from your website and follow up fast. AI lead capture and automation for small businesses and agencies. Message me on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --main:#0F2A43;
+  --bg:#F3F7FB;
+  --accent:#0E7C86;
+  --white:#fff;
+  --line:#d5e0ea;
+  --muted:#4a6178;
+  --hero:#0F2A43;
+  --card:#ffffff;
+  --link:#0E7C86;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0B1722;--main:#E6EEF5;--muted:#A5B8CA;--line:#22384B;--card:#112334;--link:#5CC8D1;}
+}
+:root[data-theme="dark"]{--bg:#0B1722;--main:#E6EEF5;--muted:#A5B8CA;--line:#22384B;--card:#112334;--link:#5CC8D1;}
+:root[data-theme="light"]{--bg:#F3F7FB;--main:#0F2A43;--muted:#4a6178;--line:#d5e0ea;--card:#ffffff;--link:#0E7C86}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  background:var(--bg);color:var(--main);line-height:1.6;font-size:17px;
+}
+a{color:var(--link)}
+.btn,.btn:hover{color:var(--white)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h1,h2,h3{line-height:1.15;letter-spacing:-.01em}
+h2{font-size:1.6rem;font-weight:800;margin-bottom:20px}
+h3{font-size:1.1rem;font-weight:600;margin-bottom:6px}
+p{max-width:60ch}
+
+/* hero */
+.hero{background-color:var(--hero);background-image:linear-gradient(rgba(8,22,38,.72),rgba(8,22,38,.78)),url("images/hero.webp");background-size:cover;background-position:center;color:var(--white);padding:56px 0 64px;border:0}
+.brand{font-weight:600;font-size:1rem;opacity:.85;margin-bottom:36px}
+.hero h1{font-size:clamp(2.3rem,9vw,3.8rem);font-weight:800;margin-bottom:18px}
+.hero p{font-size:1.1rem;opacity:.9;margin-bottom:30px}
+.btn{
+  display:inline-block;background:var(--accent);color:var(--white);text-decoration:none;
+  font-weight:600;padding:15px 26px;border-radius:8px;font-size:1.05rem;
+  transition:background .2s;
+}
+.btn:hover{background:#0a6870}
+.hero .btn{box-shadow:0 0 0 2px rgba(255,255,255,.25)}
+
+.theme-btn{
+  position:fixed;top:12px;right:12px;z-index:10;font:inherit;font-size:.9rem;font-weight:600;
+  background:var(--card);color:var(--main);border:1px solid var(--line);border-radius:999px;
+  padding:8px 14px;cursor:pointer;
+}
+/* enquiry form */
+.enquiry form{display:grid;gap:16px;max-width:520px}
+.field{display:grid;gap:6px}
+.field label{font-weight:600;font-size:.95rem}
+.field input,.field select,.field textarea{
+  font:inherit;font-size:1rem;color:var(--main);background:var(--card);
+  border:1.5px solid #6d8399;border-radius:8px;padding:12px 14px;width:100%;
+  transition:border-color .2s,box-shadow .2s;
+}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--link);box-shadow:0 0 0 3px rgba(14,124,134,.25);outline:none}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+button.btn{border:0;cursor:pointer;font:inherit;font-weight:600;font-size:1.05rem;justify-self:start}
+button.btn:disabled{opacity:.6;cursor:wait}
+.form-status{min-height:1.6em;font-weight:600}
+.form-note{font-size:.85rem;color:var(--muted)}
+/* services */
+.lead{color:var(--muted);margin-bottom:22px}
+figure.pic{margin:0 0 26px}
+figure.pic img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;background:var(--line)}
+figure.pic figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
+.services{list-style:none;display:grid;gap:0}
+.services li{padding:18px 0;border-bottom:1px solid var(--line)}
+.services li:first-child{padding-top:0}
+.services li:last-child{border-bottom:0}
+.services p{color:var(--muted)}
+
+/* packages */
+.packages{display:grid;gap:26px;margin-top:30px}
+.pack{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px 22px;
+  display:flex;flex-direction:column;position:relative;transition:transform .2s,border-color .2s;
+}
+.pack:hover{transform:translateY(-3px);border-color:var(--link)}
+.pack.rec{border:2px solid var(--link)}
+.badge{
+  position:absolute;top:-13px;right:18px;background:var(--accent);color:var(--white);
+  font-size:.8rem;font-weight:600;padding:4px 12px;border-radius:999px;
+}
+.pack h3{font-size:1.3rem;margin-bottom:2px}
+.pack .kind{color:var(--muted);margin-bottom:14px}
+.pack .price{font-size:2.3rem;font-weight:800;line-height:1.1}
+.pack .pkr{color:var(--muted);font-size:.95rem;margin:4px 0 16px}
+.pack ul{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:8px}
+.pack li{position:relative;padding-left:24px}
+.pack li::before{content:"\2713";position:absolute;left:0;color:var(--link);font-weight:800}
+.pack .btn{margin-top:auto;text-align:center}
+/* samples */
+.sample{border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:18px;margin-bottom:14px;background:var(--card)}
+.sample p{color:var(--muted)}
+
+/* steps */
+.steps{list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 0 22px 52px}
+.steps li::before{
+  content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;
+  background:var(--accent);color:var(--white);font-weight:800;display:grid;place-items:center;
+}
+.steps li::after{content:"";position:absolute;left:17px;top:40px;bottom:4px;width:2px;background:var(--line)}
+.steps li:last-child::after{display:none}
+.steps p{color:var(--muted)}
+
+/* contact */
+.contact dl{display:grid;gap:14px;margin-bottom:26px}
+.contact dt{font-weight:600;font-size:.95rem;color:var(--muted)}
+.contact dd{font-size:1.15rem;word-break:break-word}
+footer{background:var(--hero);color:var(--white);padding:26px 0;font-size:.9rem;opacity:.95}
+
+@media (min-width:700px){
+  body{font-size:18px}
+  section{padding:64px 0}
+  .hero{padding:80px 0 88px}
+}
+.btn{transition:background .2s,transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+a:not(.btn){text-underline-offset:3px;transition:color .2s}
+a:not(.btn):hover{text-decoration-thickness:2px}
+.services li{transition:padding-left .2s}
+.services h3{transition:color .2s}
+.services li:hover h3{color:var(--link)}
+.sample{transition:transform .2s,border-color .2s}
+.sample:hover{transform:translateY(-3px);border-left-color:var(--link)}
+.theme-btn{transition:background .2s,transform .2s}
+.theme-btn:hover{transform:translateY(-1px)}
+.social{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.social a{
+  display:inline-block;padding:9px 16px;border:1px solid var(--line);border-radius:999px;
+  background:var(--card);text-decoration:none;font-weight:600;font-size:.95rem;
+  transition:border-color .2s,transform .2s;
+}
+.social a:hover{border-color:var(--link);transform:translateY(-2px)}
+@media (min-width:900px){
+  .wrap{max-width:960px}
+  figure.pic img{aspect-ratio:16/7;max-height:340px}
+  .services{grid-template-columns:repeat(3,1fr);gap:20px}
+  .packages{grid-template-columns:repeat(3,1fr);align-items:stretch}
+  .services li,.services li:first-child,.services li:last-child{
+    border:1px solid var(--line);border-radius:8px;padding:22px;background:var(--card);
+  }
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<button class="theme-btn" id="themeBtn" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+
+<header class="hero" role="banner" aria-label="Introduction">
+  <div class="wrap">
+    <div class="brand">AuraStudio · Laiba Aftab · Chichawatni, Pakistan</div>
+    <h1>Capture leads from your website and never lose one to a slow reply</h1>
+    <p>AI lead capture, follow-up automation and web development for small businesses, founders and agencies.</p>
+    <a class="btn" href="https://wa.me/923248957840?text=Hi%2C%20I%20saw%20your%20page%20and%20want%20to%20talk%20about%20automation." target="_blank" rel="noopener">Message me on WhatsApp</a>
+  </div>
+</header>
+
+<main>
+  <section id="problem">
+    <div class="wrap">
+      <figure class="pic">
+        <img src="images/about.webp" width="1200" height="900" loading="lazy" onerror="this.parentNode.style.display='none'" alt="A phone resting quietly on a desk, waiting for a reply (AI-generated image).">
+        <figcaption>AI-generated image</figcaption>
+      </figure>
+      <h2>Why leads go quiet</h2>
+      <p>Most leads go quiet because nobody replied or followed up in time. I build systems that capture enquiries, qualify them, reply instantly and keep your pipeline moving, so you can focus on the work only you can do.</p>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <figure class="pic">
+        <img src="images/service.webp" width="1200" height="900" loading="lazy" onerror="this.parentNode.style.display='none'" alt="A notebook with a hand-drawn flow diagram of boxes and arrows next to a laptop on a desk (AI-generated image).">
+        <figcaption>AI-generated image</figcaption>
+      </figure>
+      <h2>What I build for you</h2>
+      <p class="lead">I set up forms, chat and follow-up messages that run on their own. I also build the website that brings people in.</p>
+      <ul class="services">
+        <li>
+          <h3>Lead capture for businesses and agencies</h3>
+          <p>Forms and chat that collect the right details from the first message, so serious enquiries stand out.</p>
+        </li>
+        <li>
+          <h3>Web development</h3>
+          <p>Custom sites and landing pages built with Next.js, HTML, CSS and JavaScript.</p>
+        </li>
+        <li>
+          <h3>AI automation</h3>
+          <p>Instant replies, reminders and CRM sync, built with n8n, Python and AI models like Claude, ChatGPT and Gemini.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <div class="wrap">
+      <h2>Packages</h2>
+      <p class="lead">Every project is quoted up front. These are starting points. Typical turnaround is 10 to 21 days. PKR, USD and GBP are accepted.</p>
+      <div class="packages">
+        <article class="pack">
+          <h3>Starter</h3>
+          <p class="kind">Single-page site</p>
+          <p class="price">$150</p>
+          <p class="pkr">about PKR 42,000</p>
+          <ul>
+            <li>Single-page website</li>
+            <li>Mobile responsive</li>
+            <li>Contact form</li>
+            <li>1 round of revisions</li>
+          </ul>
+          <a class="btn" href="https://wa.me/923248957840?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20the%20Starter%20package." target="_blank" rel="noopener">Get a quote</a>
+        </article>
+        <article class="pack rec">
+          <span class="badge">Recommended</span>
+          <h3>Business</h3>
+          <p class="kind">Site + automation</p>
+          <p class="price">$350</p>
+          <p class="pkr">about PKR 98,000</p>
+          <ul>
+            <li>Up to 5 pages</li>
+            <li>Lead-capture form connected to an n8n workflow</li>
+            <li>Instant automatic reply to every enquiry</li>
+            <li>WhatsApp link</li>
+            <li>Basic SEO setup</li>
+            <li>Tested on mobile, tablet and desktop</li>
+            <li>2 rounds of revisions</li>
+          </ul>
+          <a class="btn" href="https://wa.me/923248957840?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20the%20Business%20package." target="_blank" rel="noopener">Get a quote</a>
+        </article>
+        <article class="pack">
+          <h3>E-commerce</h3>
+          <p class="kind">Online store</p>
+          <p class="price">from $600</p>
+          <p class="pkr">about PKR 168,000, scoped after a call</p>
+          <ul>
+            <li>Full online store</li>
+            <li>Product and checkout setup</li>
+            <li>Local and international payments</li>
+            <li>Launch support</li>
+          </ul>
+          <a class="btn" href="https://wa.me/923248957840?text=Hi%2C%20I%20would%20like%20a%20quote%20for%20the%20E-commerce%20package." target="_blank" rel="noopener">Get a quote</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="samples">
+    <div class="wrap">
+      <h2>2 sample projects</h2>
+      <div class="sample">
+        <h3>AI Lead Capture Chatbot</h3>
+        <p>A live demo assistant for real estate and clinic websites that answers questions and collects leads. <a href="https://laibapafaftab-debug.github.io/chatbotdemo.html/" target="_blank" rel="noopener">Open the demo</a></p>
+      </div>
+      <div class="sample">
+        <h3>AuraStudio website</h3>
+        <p>My own site for AI lead capture and follow-up automation. <a href="https://laibapafaftab-debug.github.io/aurastudio-website/" target="_blank" rel="noopener">Visit the site</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <h2>How we start</h2>
+      <p class="lead">You message me on WhatsApp and tell me where your leads come from. I map the flow, build it and test it before you go live.</p>
+      <ol class="steps">
+        <li>
+          <h3>Discovery call</h3>
+          <p>Message me on WhatsApp and tell me where your leads come from and where they slip away.</p>
+        </li>
+        <li>
+          <h3>Build and test</h3>
+          <p>I map the flow, build it and test it with realistic sample enquiries.</p>
+        </li>
+        <li>
+          <h3>Launch and handover</h3>
+          <p>We go live, and you get clear documentation so you know how everything works.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="enquiry" class="enquiry">
+    <div class="wrap">
+      <h2>Send me an enquiry</h2>
+      <p class="lead">Tell me a little about what you need and where your leads come from.</p>
+      <form id="enquiryForm" name="enquiry" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="enquiry">
+        <p class="hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="f-phone">WhatsApp number</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required>
+        </div>
+        <div class="field">
+          <label for="f-email">Email (optional)</label>
+          <input id="f-email" name="email" type="email" autocomplete="email">
+        </div>
+        <div class="field">
+          <label for="f-need">What do you need?</label>
+          <select id="f-need" name="need" required>
+            <option value="" selected disabled>Choose one</option>
+            <option>Lead capture for businesses and agencies</option>
+            <option>Web development</option>
+            <option>AI automation</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-msg">Message (optional)</label>
+          <textarea id="f-msg" name="message"></textarea>
+        </div>
+        <button class="btn" type="submit">Send enquiry</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <p class="form-note">Prefer chat? Use the WhatsApp button below.</p>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <dl>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/923248957840" target="_blank" rel="noopener">03248957840</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:laibapafaftab@gmail.com">laibapafaftab@gmail.com</a></dd></div>
+      </dl>
+      <p class="social">
+        <a href="https://www.linkedin.com/in/laiba-aftab-211705420/" target="_blank" rel="noopener" aria-label="Laiba Aftab on LinkedIn">LinkedIn</a>
+        <a href="https://www.instagram.com/thelaibaaftab/" target="_blank" rel="noopener" aria-label="Laiba Aftab on Instagram">Instagram</a>
+        <a href="https://github.com/laibapafaftab-debug" target="_blank" rel="noopener" aria-label="Laiba Aftab on GitHub">GitHub</a>
+      </p>
+      <a class="btn" href="https://wa.me/923248957840?text=Hi%2C%20I%20saw%20your%20page%20and%20want%20to%20talk%20about%20automation." target="_blank" rel="noopener">Message me on WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 AuraStudio. Designed and built by Laiba Aftab.</div>
+</footer>
+
+<script>
+(function(){
+  var f=document.getElementById("enquiryForm");if(!f)return;
+  var st=document.getElementById("formStatus"),b=f.querySelector("button");
+  f.addEventListener("submit",function(e){
+    e.preventDefault();b.disabled=true;st.textContent="Sending...";
+    fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()})
+      .then(function(r){if(!r.ok)throw new Error("fail");f.reset();st.textContent="Thank you! I have received your enquiry and will get back to you.";})
+      .catch(function(){st.innerHTML='Could not send. Please message me on <a href="https://wa.me/923248957840" target="_blank" rel="noopener">WhatsApp</a> instead.';})
+      .then(function(){b.disabled=false;});
+  });
+})();
+</script>
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById("themeBtn");
+  var mq=window.matchMedia("(prefers-color-scheme: dark)");
+  function current(){return root.getAttribute("data-theme")||(mq.matches?"dark":"light");}
+  function label(){btn.textContent=current()==="dark"?"Light mode":"Dark mode";}
+  try{var saved=localStorage.getItem("theme");if(saved==="dark"||saved==="light")root.setAttribute("data-theme",saved);}catch(e){}
+  label();
+  btn.addEventListener("click",function(){
+    var next=current()==="dark"?"light":"dark";
+    root.setAttribute("data-theme",next);
+    try{localStorage.setItem("theme",next);}catch(e){}
+    label();
+  });
+  if(mq.addEventListener)mq.addEventListener("change",label);
+})();
+</script>
+</body>
+</html>
